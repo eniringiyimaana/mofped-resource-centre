@@ -1,0 +1,205 @@
+<mxfile host="app.diagrams.net" agent="5.0">
+  <diagram name="ER Diagram" id="er-diagram">
+    <mxGraphModel dx="2056" dy="975" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2100" pageHeight="1500" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;" value="&lt;b&gt;ENTITY RELATIONSHIP DIAGRAM (ERD)&lt;/b&gt;&lt;br&gt;MoFPED Resource Centre Database" vertex="1">
+          <mxGeometry height="50" width="700" x="650" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="actors-box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6F2FF;strokeColor=#003366;strokeWidth=2;fontSize=11;align=center;" value="&lt;b&gt;ACTORS / EXTERNAL ENTITIES&lt;/b&gt;" vertex="1">
+          <mxGeometry height="25" width="200" x="40" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="actor-admin" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6F2FF;strokeColor=#003366;strokeWidth=1;align=left;spacingLeft=8;fontSize=9;" value="&lt;b&gt;ADMINISTRATOR&lt;/b&gt;&lt;br&gt;• Manage Users&lt;br&gt;• Manage Roles&lt;br&gt;• System Settings&lt;br&gt;• View Reports&lt;br&gt;• View Audit Logs" vertex="1">
+          <mxGeometry height="100" width="200" x="40" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="actor-librarian" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6F2FF;strokeColor=#003366;strokeWidth=1;align=left;spacingLeft=8;fontSize=9;" value="&lt;b&gt;LIBRARIAN&lt;/b&gt;&lt;br&gt;• Upload Resources&lt;br&gt;• Manage Tutorials&lt;br&gt;• Manage FAQs&lt;br&gt;• Approve Requests&lt;br&gt;• Manage Announcements" vertex="1">
+          <mxGeometry height="100" width="200" x="40" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="actor-user" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6F2FF;strokeColor=#003366;strokeWidth=1;align=left;spacingLeft=8;fontSize=9;" value="&lt;b&gt;REGISTERED USER&lt;/b&gt;&lt;br&gt;• Search Resources&lt;br&gt;• Download Documents&lt;br&gt;• Bookmark Resources&lt;br&gt;• Request Documents&lt;br&gt;• Submit Feedback" vertex="1">
+          <mxGeometry height="100" width="200" x="40" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="actor-visitor" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6F2FF;strokeColor=#003366;strokeWidth=1;align=left;spacingLeft=8;fontSize=9;" value="&lt;b&gt;VISITOR&lt;/b&gt;&lt;br&gt;• Browse Resources&lt;br&gt;• Search Resources&lt;br&gt;• Read Guides&lt;br&gt;• View Tutorials&lt;br&gt;• Register Account" vertex="1">
+          <mxGeometry height="100" width="200" x="40" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="users-table" parent="1" style="shape=table;startSize=25;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#4472C4;strokeColor=#2F5597;fontColor=#FFFFFF;fontSize=11;" value="USERS" vertex="1">
+          <mxGeometry height="260" width="230" x="320" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="users-cols" parent="users-table" style="shape=partialRectangle;align=left;spacingLeft=6;overflow=fill;fontSize=9;" value="PK  user_id INT (AI)&#xa;    username VARCHAR(50) (UQ)&#xa;    password_hash VARCHAR(255)&#xa;    full_name VARCHAR(100)&#xa;    email VARCHAR(100) (UQ)&#xa;    phone VARCHAR(20)&#xa;    department VARCHAR(100)&#xa;FK  role_id INT → ROLES&#xa;    is_active BOOLEAN DEFAULT 1&#xa;    email_verified BOOLEAN DEFAULT 0&#xa;    verification_token VARCHAR(255)&#xa;    reset_token VARCHAR(255)&#xa;    reset_token_expiry DATETIME&#xa;    last_login DATETIME&#xa;    created_at TIMESTAMP&#xa;    updated_at TIMESTAMP" vertex="1">
+          <mxGeometry height="235" width="230" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="roles-table" parent="1" style="shape=table;startSize=25;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#4472C4;strokeColor=#2F5597;fontColor=#FFFFFF;fontSize=11;" value="ROLES" vertex="1">
+          <mxGeometry height="130" width="200" x="740" y="117.5" as="geometry" />
+        </mxCell>
+        <mxCell id="roles-cols" parent="roles-table" style="shape=partialRectangle;align=left;spacingLeft=6;overflow=fill;fontSize=9;" value="PK  role_id INT (AI)&#xa;    name VARCHAR(50) NOT NULL&#xa;    description TEXT&#xa;    created_at TIMESTAMP" vertex="1">
+          <mxGeometry height="105" width="200" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-users-roles" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=8;" value="Has" vertex="1">
+          <mxGeometry height="35" width="50" x="585" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="users-table" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=1.5;" target="rel-users-roles">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="rel-users-roles" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=1.5;" target="roles-table">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;" value="N" vertex="1">
+          <mxGeometry height="15" width="20" x="555" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;" value="1" vertex="1">
+          <mxGeometry height="15" width="20" x="635" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="categories-table" parent="1" style="shape=table;startSize=25;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#548235;strokeColor=#3A5A24;fontColor=#FFFFFF;fontSize=11;" value="RESOURCE_CATEGORIES" vertex="1">
+          <mxGeometry height="170" width="240" x="320" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="categories-cols" parent="categories-table" style="shape=partialRectangle;align=left;spacingLeft=6;overflow=fill;fontSize=9;" value="PK  category_id INT (AI)&#xa;    slug VARCHAR(100) (UQ)&#xa;    name VARCHAR(100) NOT NULL&#xa;    description TEXT&#xa;    icon_class VARCHAR(50)&#xa;    display_order INT DEFAULT 0&#xa;    is_active BOOLEAN DEFAULT 1&#xa;    created_at TIMESTAMP" vertex="1">
+          <mxGeometry height="145" width="240" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="types-table" parent="1" style="shape=table;startSize=25;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#548235;strokeColor=#3A5A24;fontColor=#FFFFFF;fontSize=11;" value="RESOURCE_TYPES" vertex="1">
+          <mxGeometry height="130" width="200" x="740" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="types-cols" parent="types-table" style="shape=partialRectangle;align=left;spacingLeft=6;overflow=fill;fontSize=9;" value="PK  type_id INT (AI)&#xa;    name VARCHAR(50) NOT NULL&#xa;    extension VARCHAR(50)&#xa;    mime_type VARCHAR(100)" vertex="1">
+          <mxGeometry height="105" width="200" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="resources-table" parent="1" style="shape=table;startSize=25;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#548235;strokeColor=#3A5A24;fontColor=#FFFFFF;fontSize=11;" value="RESOURCES" vertex="1">
+          <mxGeometry height="320" width="270" x="320" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="resources-cols" parent="resources-table" style="shape=partialRectangle;align=left;spacingLeft=6;overflow=fill;fontSize=9;" value="PK  resource_id INT (AI)&#xa;    slug VARCHAR(255) (UQ)&#xa;    title VARCHAR(255) NOT NULL&#xa;    description TEXT&#xa;    author VARCHAR(200)&#xa;    publisher VARCHAR(200)&#xa;    publication_year YEAR&#xa;    isbn VARCHAR(20)&#xa;FK  category_id INT → CATEGORIES&#xa;FK  type_id INT → RESOURCE_TYPES&#xa;    file_path VARCHAR(500)&#xa;    file_size BIGINT&#xa;    thumbnail_path VARCHAR(500)&#xa;    download_count INT DEFAULT 0&#xa;    view_count INT DEFAULT 0&#xa;    is_featured BOOLEAN DEFAULT 0&#xa;    is_active BOOLEAN DEFAULT 1&#xa;FK  uploaded_by INT → USERS&#xa;    created_at TIMESTAMP&#xa;    updated_at TIMESTAMP" vertex="1">
+          <mxGeometry height="295" width="270" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-res-cat" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=8;" value="Belongs To" vertex="1">
+          <mxGeometry height="35" width="60" x="305" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="categories-table" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=1.5;" target="rel-res-cat">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="565" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="rel-res-cat" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=1.5;" target="resources-table">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;" value="1" vertex="1">
+          <mxGeometry height="15" width="20" x="295" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;" value="N" vertex="1">
+          <mxGeometry height="15" width="20" x="365" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-res-type" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=8;" value="Has" vertex="1">
+          <mxGeometry height="35" width="50" x="645" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="types-table" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=1.5;" target="rel-res-type">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="rel-res-type" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=1.5;" target="resources-table">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;" value="1" vertex="1">
+          <mxGeometry height="15" width="20" x="630" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;" value="N" vertex="1">
+          <mxGeometry height="15" width="20" x="690" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="downloads-table" parent="1" style="shape=table;startSize=25;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#ED7D31;strokeColor=#B85C1E;fontColor=#FFFFFF;fontSize=11;" value="DOWNLOADS" vertex="1">
+          <mxGeometry height="160" width="240" x="860" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="downloads-cols" parent="downloads-table" style="shape=partialRectangle;align=left;spacingLeft=6;overflow=fill;fontSize=9;" value="PK  download_id INT (AI)&#xa;FK  user_id INT → USERS&#xa;FK  resource_id INT → RESOURCES&#xa;    ip_address VARCHAR(45)&#xa;    user_agent TEXT&#xa;    downloaded_at TIMESTAMP" vertex="1">
+          <mxGeometry height="135" width="240" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-user-dl" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=8;" value="Makes" vertex="1">
+          <mxGeometry height="35" width="50" x="960" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=1.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="669" y="318" />
+            </Array>
+            <mxPoint x="549" y="320" as="sourcePoint" />
+            <mxPoint x="969.0548245614032" y="317.53837719298235" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="rel-user-dl" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=1.5;" target="downloads-table">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-res-dl" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=8;" value="Records" vertex="1">
+          <mxGeometry height="35" width="55" x="710" y="815" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="resources-table" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=1.5;" target="rel-res-dl">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="590" y="850" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="rel-res-dl" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=1.5;" target="downloads-table">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bookmarks-table" parent="1" style="shape=table;startSize=25;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#ED7D31;strokeColor=#B85C1E;fontColor=#FFFFFF;fontSize=11;" value="BOOKMARKS" vertex="1">
+          <mxGeometry height="130" width="220" x="1193" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="bookmarks-cols" parent="bookmarks-table" style="shape=partialRectangle;align=left;spacingLeft=6;overflow=fill;fontSize=9;" value="PK  bookmark_id INT (AI)&#xa;FK  user_id INT → USERS&#xa;FK  resource_id INT → RESOURCES&#xa;    created_at TIMESTAMP&#xa;    (UNIQUE: user_id + resource_id)" vertex="1">
+          <mxGeometry height="105" width="220" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="requests-table" parent="1" style="shape=table;startSize=25;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#C00050;strokeColor=#8B0046;fontColor=#FFFFFF;fontSize=11;" value="DOCUMENT_REQUESTS" vertex="1">
+          <mxGeometry height="240" width="270" x="1193" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="requests-cols" parent="requests-table" style="shape=partialRectangle;align=left;spacingLeft=6;overflow=fill;fontSize=9;" value="PK  request_id INT (AI)&#xa;FK  user_id INT → USERS&#xa;    title VARCHAR(255) NOT NULL&#xa;    author VARCHAR(200)&#xa;    publication_year YEAR&#xa;    isbn VARCHAR(20)&#xa;    reason TEXT&#xa;    urgency_level ENUM(&#39;low&#39;,&#39;medium&#39;,&#39;high&#39;)&#xa;    status ENUM(&#39;pending&#39;,&#39;approved&#39;,&#39;rejected&#39;,&#39;fulfilled&#39;)&#xa;FK  approved_by INT → USERS&#xa;    notes TEXT&#xa;    created_at TIMESTAMP&#xa;    updated_at TIMESTAMP" vertex="1">
+          <mxGeometry height="215" width="270" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="feedback-table" parent="1" style="shape=table;startSize=25;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#FFC000;strokeColor=#B8860B;fontColor=#000000;fontSize=11;" value="FEEDBACK" vertex="1">
+          <mxGeometry height="230" width="270" x="1193" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="feedback-cols" parent="feedback-table" style="shape=partialRectangle;align=left;spacingLeft=6;overflow=fill;fontSize=9;" value="PK  feedback_id INT (AI)&#xa;FK  user_id INT → USERS&#xa;    feedback_type ENUM(&#39;suggestion&#39;,&#39;complaint&#39;,&#39;rating&#39;)&#xa;    rating INT (1-5)&#xa;    comment TEXT NOT NULL&#xa;    status ENUM(&#39;pending&#39;,&#39;reviewed&#39;,&#39;resolved&#39;)&#xa;FK  reviewed_by INT → USERS&#xa;    admin_reply TEXT&#xa;    replied_by INT → USERS&#xa;    replied_at DATETIME&#xa;    created_at TIMESTAMP" vertex="1">
+          <mxGeometry height="205" width="270" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="tutorials-table" parent="1" style="shape=table;startSize=25;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#7030A0;strokeColor=#4B1F6A;fontColor=#FFFFFF;fontSize=11;" value="TUTORIALS" vertex="1">
+          <mxGeometry height="230" width="270" x="1193" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="tutorials-cols" parent="tutorials-table" style="shape=partialRectangle;align=left;spacingLeft=6;overflow=fill;fontSize=9;" value="PK  tutorial_id INT (AI)&#xa;    slug VARCHAR(200) (UQ)&#xa;    title VARCHAR(200) NOT NULL&#xa;    description TEXT&#xa;    content TEXT&#xa;    video_url VARCHAR(500)&#xa;    tutorial_type ENUM(&#39;text&#39;,&#39;video&#39;,&#39;pdf&#39;)&#xa;    file_path VARCHAR(500)&#xa;    duration VARCHAR(20)&#xa;    display_order INT DEFAULT 0&#xa;    is_active BOOLEAN DEFAULT 1&#xa;FK  created_by INT → USERS&#xa;    created_at TIMESTAMP&#xa;    updated_at TIMESTAMP" vertex="1">
+          <mxGeometry height="205" width="270" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="announcements-table" parent="1" style="shape=table;startSize=25;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#008080;strokeColor=#005757;fontColor=#FFFFFF;fontSize=11;" value="ANNOUNCEMENTS" vertex="1">
+          <mxGeometry height="190" width="250" x="680" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="announcements-cols" parent="announcements-table" style="shape=partialRectangle;align=left;spacingLeft=6;overflow=fill;fontSize=9;" value="PK  announcement_id INT (AI)&#xa;    title VARCHAR(200) NOT NULL&#xa;    content TEXT&#xa;    announcement_type ENUM(&#39;news&#39;,&#39;event&#39;,&#39;update&#39;,&#39;alert&#39;)&#xa;    start_date DATETIME&#xa;    end_date DATETIME&#xa;    is_active BOOLEAN DEFAULT 1&#xa;FK  created_by INT → USERS&#xa;    created_at TIMESTAMP" vertex="1">
+          <mxGeometry height="165" width="250" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="activity-table" parent="1" style="shape=table;startSize=25;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#666666;strokeColor=#333333;fontColor=#FFFFFF;fontSize=11;" value="ACTIVITY_LOGS" vertex="1">
+          <mxGeometry height="180" width="240" x="320" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="activity-cols" parent="activity-table" style="shape=partialRectangle;align=left;spacingLeft=6;overflow=fill;fontSize=9;" value="PK  log_id INT (AI)&#xa;FK  user_id INT → USERS&#xa;    action VARCHAR(100)&#xa;    description TEXT&#xa;    ip_address VARCHAR(45)&#xa;    user_agent TEXT&#xa;    created_at TIMESTAMP" vertex="1">
+          <mxGeometry height="155" width="240" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="settings-table" parent="1" style="shape=table;startSize=25;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#666666;strokeColor=#333333;fontColor=#FFFFFF;fontSize=11;" value="SYSTEM_SETTINGS" vertex="1">
+          <mxGeometry height="160" width="240" x="680" y="1280" as="geometry" />
+        </mxCell>
+        <mxCell id="settings-cols" parent="settings-table" style="shape=partialRectangle;align=left;spacingLeft=6;overflow=fill;fontSize=9;" value="PK  setting_id INT (AI)&#xa;    setting_key VARCHAR(100) (UQ)&#xa;    setting_value TEXT&#xa;    setting_type ENUM(&#39;text&#39;,&#39;number&#39;,&#39;boolean&#39;,&#39;json&#39;)&#xa;    description TEXT&#xa;    updated_at TIMESTAMP" vertex="1">
+          <mxGeometry height="135" width="240" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="actor-admin-interaction" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="240" y="180" as="sourcePoint" />
+            <mxPoint x="320" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="actor-lib-interaction" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="240" y="300" as="sourcePoint" />
+            <mxPoint x="320" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="actor-user-interaction" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="240" y="420" as="sourcePoint" />
+            <mxPoint x="320" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="actor-visitor-interaction" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="240" y="540" as="sourcePoint" />
+            <mxPoint x="320" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

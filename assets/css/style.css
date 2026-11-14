@@ -1,0 +1,718 @@
+/* assets/css/style.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8f9fa;
+    color: #1a1a2e;
+}
+
+:root {
+    --mofped-primary: #003366;
+    --mofped-primary-dark: #002244;
+    --mofped-primary-light: #004488;
+    --mofped-secondary: #D4A017;
+    --mofped-secondary-dark: #B8860B;
+    --mofped-background: #FFF8E7;
+    --mofped-surface: #ffffff;
+    --mofped-text: #1a1a2e;
+    --mofped-text-muted: #6b7280;
+}
+
+/* Official MoFPED Tailwind utility overrides */
+.bg-blue-600,
+.text-blue-600,
+.border-blue-600 {
+    background-color: #003366 !important;
+    color: #003366 !important;
+    border-color: #003366 !important;
+}
+.text-blue-700 {
+    color: #002244 !important;
+}
+.text-blue-800,
+.bg-blue-900 {
+    color: #001a33 !important;
+    background-color: #001a33 !important;
+}
+.from-blue-900 {
+    --tw-gradient-from: #001a33 !important;
+}
+.to-blue-700 {
+    --tw-gradient-to: #002244 !important;
+}
+.bg-blue-700 {
+    background-color: #002244 !important;
+}
+.bg-yellow-500,
+.text-yellow-500,
+.border-yellow-500 {
+    background-color: #D4A017 !important;
+    color: #D4A017 !important;
+    border-color: #D4A017 !important;
+}
+.hover\:bg-yellow-600:hover,
+.hover\:text-yellow-600:hover {
+    background-color: #B8860B !important;
+    color: #B8860B !important;
+}
+.hover\:bg-blue-700:hover,
+.hover\:text-blue-600:hover,
+.hover\:text-blue-700:hover {
+    background-color: #002244 !important;
+    color: #003366 !important;
+}
+.bg-blue-100 {
+    background-color: #e7eff9 !important;
+}
+
+/* Targeted page-specific corrections */
+nav.bg-white {
+    background-color: #F5A623 !important;
+    color: #000000 !important;
+    border-bottom: 1px solid #e0a800 !important;
+}
+nav.bg-white a.text-gray-700,
+nav.bg-white .text-gray-700 {
+    color: #111 !important;
+}
+nav.bg-white a:hover,
+nav.bg-white .hover\:text-blue-600:hover {
+    color: #000 !important;
+}
+nav.bg-white .bg-blue-600 {
+    background-color: #D4A017 !important;
+    color: #111 !important;
+}
+nav.bg-white .bg-blue-600:hover,
+nav.bg-white .hover\:bg-blue-700:hover {
+    background-color: #B8860B !important;
+    color: #111 !important;
+}
+section.bg-gradient-to-r.from-blue-900.to-blue-700 {
+    background: linear-gradient(90deg, #001a33 0%, #002244 100%) !important;
+}
+section.bg-gradient-to-r.from-blue-900.to-blue-700 .text-white {
+    color: #ffffff !important;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.slide-in-left {
+    animation: slideInLeft 0.5s ease-out;
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.slide-in-right {
+    animation: slideInRight 0.5s ease-out;
+}
+
+/* Card Hover Effects */
+.resource-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.resource-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Button Styles */
+.btn-primary {
+    background: linear-gradient(135deg, var(--mofped-primary) 0%, var(--mofped-primary-dark) 100%);
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 51, 102, 0.25);
+}
+
+.btn-secondary {
+    background: var(--mofped-secondary);
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    transform: translateY(-2px);
+    background: var(--mofped-secondary-dark);
+    box-shadow: 0 5px 15px rgba(184, 134, 11, 0.25);
+}
+
+/* Loading Spinner */
+.spinner {
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #3498db;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Line Clamp */
+.line-clamp-1 {
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Form Styles */
+.form-input:focus {
+    border-color: var(--mofped-primary);
+    box-shadow: 0 0 0 3px rgba(0, 51, 102, 0.12);
+    outline: none;
+}
+
+/* Dashboard Styles */
+.dashboard-card {
+    background: linear-gradient(135deg, #ffffff 0%, #f9fafb 100%);
+    border-radius: 12px;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+/* FAQ Accordion */
+.faq-accordion {
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    overflow: hidden;
+}
+
+.faq-question {
+    background: #f9fafb;
+    padding: 16px 20px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.faq-question:hover {
+    background: #f3f4f6;
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    padding: 0 20px;
+}
+
+.faq-answer.active {
+    max-height: 500px;
+    padding: 16px 20px;
+}
+
+/* Toast Notifications */
+.toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: white;
+    border-radius: 8px;
+    padding: 16px 24px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    animation: slideInRight 0.3s ease-out;
+    z-index: 1000;
+}
+
+.toast.success {
+    border-left: 4px solid #10b981;
+}
+
+.toast.error {
+    border-left: 4px solid #ef4444;
+}
+
+.toast.info {
+    border-left: 4px solid #004488;
+}
+
+/* Responsive Tables */
+@media (max-width: 768px) {
+    .responsive-table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .no-print {
+        display: none;
+    }
+    
+    body {
+        background: white;
+    }
+    
+    .container {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+}
+
+/* Loading States */
+.loading {
+    position: relative;
+    pointer-events: none;
+    opacity: 0.7;
+}
+
+.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid #fff;
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: spin 0.6s linear infinite;
+}
+
+/* File Upload */
+.upload-area {
+    border: 2px dashed #cbd5e1;
+    border-radius: 8px;
+    padding: 32px;
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.upload-area:hover,
+.upload-area.dragover {
+    border-color: #004488;
+    background: #eff6ff;
+}
+
+/* Progress Bar */
+.progress-bar {
+    height: 6px;
+    background: #e5e7eb;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #004488, #002244);
+    border-radius: 3px;
+    transition: width 0.3s ease;
+}
+
+/* Responsive Grid */
+@media (max-width: 640px) {
+    .grid-responsive {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (min-width: 641px) and (max-width: 768px) {
+    .grid-responsive {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 769px) {
+    .grid-responsive {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* ============================================================
+   MoFPED HOVER NAVIGATION - Official Style
+   Based on https://www.finance.go.ug
+   ============================================================ */
+
+/* ===== MAIN NAVIGATION ===== */
+.navbar-mofped {
+    background-color: #003366 !important;
+    padding: 0 !important;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar-mofped .navbar-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+}
+
+.navbar-mofped .navbar-nav .nav-item {
+    position: relative;
+}
+
+.navbar-mofped .navbar-nav .nav-link {
+    color: rgba(255,255,255,0.9) !important;
+    padding: 14px 20px !important;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-block;
+}
+
+.navbar-mofped .navbar-nav .nav-link:hover {
+    color: #F5D742 !important;
+    background-color: rgba(255,255,255,0.05);
+}
+
+.navbar-mofped .navbar-nav .nav-link.active {
+    color: #F5D742 !important;
+}
+
+.navbar-mofped .navbar-nav .nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60%;
+    height: 2px;
+    background-color: #F5D742;
+}
+
+/* ===== DROPDOWN MENU (Hover) ===== */
+.navbar-mofped .dropdown-menu {
+    background-color: #ffffff !important;
+    border: none !important;
+    border-radius: 0 0 8px 8px !important;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15) !important;
+    padding: 10px 0 !important;
+    min-width: 260px !important;
+    margin-top: 0 !important;
+    display: none;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    transform: translateY(10px);
+    border-top: 3px solid #D4A017 !important;
+}
+
+/* Show dropdown on hover */
+.navbar-mofped .dropdown:hover > .dropdown-menu,
+.navbar-mofped .dropdown.show > .dropdown-menu {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: translateY(0) !important;
+}
+
+/* ===== DROPDOWN ITEMS ===== */
+.navbar-mofped .dropdown-item {
+    color: #1a1a2e !important;
+    padding: 8px 24px !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    border-left: 3px solid transparent;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.navbar-mofped .dropdown-item:hover {
+    background-color: #FFF8E7 !important;
+    color: #003366 !important;
+    border-left-color: #D4A017;
+}
+
+.navbar-mofped .dropdown-item i {
+    margin-right: 8px;
+    color: #D4A017;
+    width: 18px;
+    text-align: center;
+}
+
+/* ===== MEGA MENU (For dropdowns with many items) ===== */
+.navbar-mofped .mega-menu {
+    min-width: 600px !important;
+    padding: 15px 0 !important;
+}
+
+.navbar-mofped .mega-menu .mega-column {
+    min-width: 200px;
+    padding: 0 15px;
+}
+
+.navbar-mofped .mega-menu .mega-column h6 {
+    color: #003366;
+    font-weight: 700;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 5px 0 8px 0;
+    border-bottom: 2px solid #D4A017;
+    margin-bottom: 8px;
+}
+
+.navbar-mofped .mega-menu .dropdown-item {
+    padding: 6px 15px !important;
+    font-size: 13px !important;
+}
+
+/* ===== DROPDOWN INDICATOR (Arrow) ===== */
+.navbar-mofped .dropdown-toggle::after {
+    display: inline-block;
+    margin-left: 6px;
+    vertical-align: middle;
+    content: '';
+    border-top: 5px solid rgba(255,255,255,0.6);
+    border-right: 4px solid transparent;
+    border-left: 4px solid transparent;
+    transition: transform 0.3s ease;
+}
+
+.navbar-mofped .dropdown:hover .dropdown-toggle::after {
+    transform: rotate(180deg);
+    border-top-color: #F5D742;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+    .navbar-mofped .navbar-nav .nav-link {
+        padding: 10px 15px !important;
+        font-size: 13px;
+    }
+    
+    .navbar-mofped .dropdown-menu {
+        position: relative !important;
+        width: 100% !important;
+        min-width: 100% !important;
+        box-shadow: none !important;
+        border: none !important;
+        padding-left: 20px !important;
+        display: none;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+    }
+    
+    .navbar-mofped .dropdown:hover > .dropdown-menu {
+        display: none;
+    }
+    
+    .navbar-mofped .dropdown.show > .dropdown-menu {
+        display: block !important;
+    }
+    
+    .navbar-mofped .dropdown-toggle::after {
+        float: right;
+        margin-top: 8px;
+    }
+    
+    .navbar-mofped .mega-menu {
+        min-width: 100% !important;
+    }
+}
+
+/* ============================================================
+   TOP BAR (Official Style)
+   ============================================================ */
+.topbar-official {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #e9ecef;
+    padding: 6px 0;
+    font-size: 12px;
+    color: #666;
+}
+
+.topbar-official .topbar-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    align-items: center;
+}
+
+.topbar-official .topbar-links a {
+    color: #555;
+    padding: 2px 8px;
+    transition: color 0.3s ease;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.topbar-official .topbar-links a:hover {
+    color: #003366;
+}
+
+.topbar-official .separator {
+    color: #ccc;
+}
+
+.topbar-official .topbar-right {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 5px;
+}
+
+.topbar-official .topbar-right span {
+    font-size: 11px;
+    color: #999;
+}
+
+/* ============================================================
+   LOGO SECTION
+   ============================================================ */
+.logo-mofped {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+}
+
+.logo-mofped img {
+    max-height: 70px;
+    width: auto;
+}
+
+.logo-mofped .logo-text {
+    color: #003366;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 1.3;
+}
+
+.logo-mofped .logo-text small {
+    display: block;
+    font-size: 11px;
+    font-weight: 400;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ============================================================
+   PUBLICATIONS DROPDOWN SPECIAL STYLING
+   ============================================================ */
+.publications-menu .mega-column {
+    min-width: 180px;
+}
+
+.publications-menu .mega-column h6 {
+    color: #003366;
+    font-weight: 700;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 5px 0 8px 0;
+    border-bottom: 2px solid #D4A017;
+    margin-bottom: 8px;
+}
+
+.publications-menu .dropdown-item {
+    font-size: 13px !important;
+    padding: 5px 15px !important;
+}
+
+/* ============================================================
+   ANIMATIONS
+   ============================================================ */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.navbar-mofped .dropdown-menu {
+    animation: fadeInDown 0.2s ease forwards;
+}
+

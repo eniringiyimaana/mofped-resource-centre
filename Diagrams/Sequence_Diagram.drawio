@@ -1,0 +1,208 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0">
+  <diagram name="Sequence Diagram" id="sequence-diagram">
+    <mxGraphModel dx="1480" dy="821" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontColor=#1a56db;" value="&lt;b&gt;MoFPED RESOURCE CENTRE - SEQUENCE DIAGRAM (Download Document)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="500" x="350" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="user-lifeline" parent="1" style="shape=umlLifeline;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=2;fontSize=12;" value="&lt;b&gt;User&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="80" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="user-line" edge="1" parent="1" source="user-lifeline" style="endArrow=none;html=1;strokeWidth=2;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="browser-lifeline" parent="1" style="shape=umlLifeline;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1976D2;strokeWidth=2;fontSize=12;" value="&lt;b&gt;Browser&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="280" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="browser-line" edge="1" parent="1" source="browser-lifeline" style="endArrow=none;html=1;strokeWidth=2;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="330" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="server-lifeline" parent="1" style="shape=umlLifeline;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontSize=12;" value="&lt;b&gt;Web Server&lt;/b&gt;&lt;br&gt;(PHP)" vertex="1">
+          <mxGeometry height="50" width="110" x="500" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="server-line" edge="1" parent="1" source="server-lifeline" style="endArrow=none;html=1;strokeWidth=2;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="555" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="db-lifeline" parent="1" style="shape=umlLifeline;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#6A1B9A;strokeWidth=2;fontSize=12;" value="&lt;b&gt;Database&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="740" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="db-line" edge="1" parent="1" source="db-lifeline" style="endArrow=none;html=1;strokeWidth=2;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="storage-lifeline" parent="1" style="shape=umlLifeline;whiteSpace=wrap;html=1;fillColor=#FCE4EC;strokeColor=#C2185B;strokeWidth=2;fontSize=12;" value="&lt;b&gt;File&lt;br&gt;Storage&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="100" x="960" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="storage-line" edge="1" parent="1" source="storage-lifeline" style="endArrow=none;html=1;strokeWidth=2;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1010" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="user-activation" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#E65100;strokeWidth=2;startSize=0;" value="" vertex="1">
+          <mxGeometry height="150" width="20" x="105" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="browser-activation" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#1976D2;strokeWidth=2;startSize=0;" value="" vertex="1">
+          <mxGeometry height="200" width="20" x="305" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="server-activation" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#2E7D32;strokeWidth=2;startSize=0;" value="" vertex="1">
+          <mxGeometry height="300" width="20" x="530" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="db-activation" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#6A1B9A;strokeWidth=2;startSize=0;" value="" vertex="1">
+          <mxGeometry height="150" width="20" x="765" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="storage-activation" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#C2185B;strokeWidth=2;startSize=0;" value="" vertex="1">
+          <mxGeometry height="100" width="20" x="985" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="msg1" edge="1" parent="1" source="user-activation" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=10;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" value="1: Click Download Button">
+          <mxGeometry relative="1" x="0.1676" y="12" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="125" y="228.75" as="sourcePoint" />
+            <mxPoint x="305" y="251.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg2" edge="1" parent="1" source="browser-activation" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=10;exitX=1.013;exitY=0.911;exitDx=0;exitDy=0;exitPerimeter=0;" value="2: HTTP GET Request (download.php?id=123)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="220" as="sourcePoint" />
+            <mxPoint x="520" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg3" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=10;" target="server-activation" value="3: Check Authentication">
+          <mxGeometry relative="1" x="-0.3217" y="100" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="760" y="350" as="sourcePoint" />
+            <mxPoint x="600" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg4" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=10;" value="4: Validate User Session">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="400" as="sourcePoint" />
+            <mxPoint x="760" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg5" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=10;dashed=1;entryX=1.237;entryY=0.621;entryDx=0;entryDy=0;entryPerimeter=0;" target="server-activation" value="5: Return User Data">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="390" as="sourcePoint" />
+            <mxPoint x="560" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg6" edge="1" parent="1" source="server-activation" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=10;entryX=0.066;entryY=0.706;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1.132;exitY=0.569;exitDx=0;exitDy=0;exitPerimeter=0;" target="db-activation" value="6: Get Resource Details">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="550" y="350" as="sourcePoint" />
+            <mxPoint x="750" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg7" edge="1" parent="1" source="db-activation" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=10;dashed=1;exitX=-0.197;exitY=0.586;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.816;entryY=0.541;entryDx=0;entryDy=0;entryPerimeter=0;" target="server-activation" value="7: Return Resource Data">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="780" y="380" as="sourcePoint" />
+            <mxPoint x="560" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg8" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=10;" target="storage-activation" value="8: Check if File Exists">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="420" as="sourcePoint" />
+            <mxPoint x="970" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg9" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=10;dashed=1;entryX=1.237;entryY=0.8;entryDx=0;entryDy=0;entryPerimeter=0;" target="server-activation" value="9: File Exists">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="980" y="440" as="sourcePoint" />
+            <mxPoint x="580" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg10" edge="1" parent="1" source="server-activation" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=10;exitX=1.184;exitY=0.411;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.039;entryY=0.355;entryDx=0;entryDy=0;entryPerimeter=0;" target="db-activation" value="10: Update Download Count">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="550" y="470" as="sourcePoint" />
+            <mxPoint x="750" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg11" edge="1" parent="1" source="server-activation" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=10;entryX=0;entryY=0.25;entryDx=0;entryDy=0;exitX=1.079;exitY=0.344;exitDx=0;exitDy=0;exitPerimeter=0;" target="db-activation" value="11: Log Download Activity">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="500" as="sourcePoint" />
+            <mxPoint x="760" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg12" edge="1" parent="1" source="storage-activation" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=10;dashed=1;entryX=0.974;entryY=0.888;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.171;exitY=0.879;exitDx=0;exitDy=0;exitPerimeter=0;" target="server-activation" value="12: Return File Content">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="990" y="480" as="sourcePoint" />
+            <mxPoint x="570" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg13" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=10;entryX=0.855;entryY=0.648;entryDx=0;entryDy=0;entryPerimeter=0;" target="browser-activation" value="13: HTTP Response (File Stream)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="270" as="sourcePoint" />
+            <mxPoint x="330" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg14" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=10;" value="14: Prompt Download/Save">
+          <mxGeometry relative="1" x="0.0555" y="19" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="205" y="281" />
+            </Array>
+            <mxPoint x="305" y="281" as="sourcePoint" />
+            <mxPoint x="125" y="280.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg15" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=10;entryX=-0.197;entryY=0.379;entryDx=0;entryDy=0;entryPerimeter=0;" value="15: Save File to Device">
+          <mxGeometry relative="1" x="0.0556" y="18" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points" />
+            <mxPoint x="127" y="198.0429968827259" as="sourcePoint" />
+            <mxPoint x="303.0600000000002" y="198.79999999999995" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alt-fragment" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#FFF9C4;strokeColor=#F9A825;strokeWidth=2;startSize=25;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="100" width="300" x="470" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="alt-label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontStyle=1;" value="alt [If User Not Logged In]" vertex="1">
+          <mxGeometry height="20" width="200" x="475" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="msg16" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=10;dashed=1;" target="browser-activation" value="Redirect to Login Page">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="240" as="sourcePoint" />
+            <mxPoint x="330" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="100" width="450" x="80" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;" value="&lt;b&gt;LEGEND&lt;/b&gt;" vertex="1">
+          <mxGeometry height="25" width="450" x="80" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-solid" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="100" y="765" as="sourcePoint" />
+            <mxPoint x="140" y="765" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="leg-solid-txt" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;" value="Synchronous Message" vertex="1">
+          <mxGeometry height="20" width="130" x="150" y="758" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-dashed" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="765" as="sourcePoint" />
+            <mxPoint x="340" y="765" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="leg-dashed-txt" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;" value="Return / Response" vertex="1">
+          <mxGeometry height="20" width="110" x="350" y="758" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-alt" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#FFF9C4;strokeColor=#F9A825;strokeWidth=2;startSize=0;" value="" vertex="1">
+          <mxGeometry height="15" width="20" x="100" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-alt-txt" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;" value="Alternative / Conditional Flow" vertex="1">
+          <mxGeometry height="20" width="160" x="130" y="788" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

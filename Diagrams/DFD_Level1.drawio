@@ -1,0 +1,129 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0">
+  <diagram name="DFD Level 1" id="dfd-level1">
+    <mxGraphModel dx="2009" dy="1066" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontColor=#1a56db;" value="&lt;b&gt;MoFPED RESOURCE CENTRE - DATA FLOW DIAGRAM (DFD Level 1)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="600" x="400" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" parent="1" style="shape=actor;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontSize=11;fontStyle=1;" value="ADMINISTRATOR" vertex="1">
+          <mxGeometry height="80" width="120" x="60" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="librarian" parent="1" style="shape=actor;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontSize=11;fontStyle=1;" value="LIBRARIAN" vertex="1">
+          <mxGeometry height="80" width="120" x="45" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="user" parent="1" style="shape=actor;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=2;fontSize=11;fontStyle=1;" value="REGISTERED USER" vertex="1">
+          <mxGeometry height="80" width="130" x="1250" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor" parent="1" style="shape=actor;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=2;fontSize=11;fontStyle=1;" value="VISITOR" vertex="1">
+          <mxGeometry height="80" width="120" x="1160" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="users-db" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#424242;strokeWidth=2;fontSize=10;fontStyle=1;size=12;" value="USERS DB" vertex="1">
+          <mxGeometry height="80" width="120" x="340" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="resources-db" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#424242;strokeWidth=2;fontSize=10;fontStyle=1;size=12;" value="RESOURCES DB" vertex="1">
+          <mxGeometry height="80" width="130" x="755" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="requests-db" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#424242;strokeWidth=2;fontSize=10;fontStyle=1;size=12;" value="REQUESTS DB" vertex="1">
+          <mxGeometry height="80" width="130" x="480" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="feedback-db" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#424242;strokeWidth=2;fontSize=10;fontStyle=1;size=12;" value="FEEDBACK DB" vertex="1">
+          <mxGeometry height="80" width="130" x="1045" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="activity-db" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#424242;strokeWidth=2;fontSize=10;fontStyle=1;size=12;" value="ACTIVITY LOGS" vertex="1">
+          <mxGeometry height="80" width="130" x="340" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="file-storage" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#424242;strokeWidth=2;fontSize=10;fontStyle=1;size=12;" value="FILE STORAGE" vertex="1">
+          <mxGeometry height="80" width="130" x="35" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="proc-auth" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1976D2;strokeColor=#0D47A1;fontColor=#FFFFFF;fontSize=10;fontStyle=1;align=center;" value="1.0 AUTHENTICATION&lt;br&gt;&amp; AUTHORIZATION" vertex="1">
+          <mxGeometry height="60" width="160" x="320" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="proc-resource" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1976D2;strokeColor=#0D47A1;fontColor=#FFFFFF;fontSize=10;fontStyle=1;align=center;" value="2.0 RESOURCE&lt;br&gt;MANAGEMENT" vertex="1">
+          <mxGeometry height="60" width="160" x="20" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="proc-search" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1976D2;strokeColor=#0D47A1;fontColor=#FFFFFF;fontSize=10;fontStyle=1;align=center;" value="3.0 SEARCH &lt;br&gt;&amp; DISCOVERY" vertex="1">
+          <mxGeometry height="60" width="160" x="740" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="proc-download" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1976D2;strokeColor=#0D47A1;fontColor=#FFFFFF;fontSize=10;fontStyle=1;align=center;" value="4.0 DOWNLOAD &lt;br&gt;&amp; BOOKMARK" vertex="1">
+          <mxGeometry height="60" width="160" x="1235" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="proc-request" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1976D2;strokeColor=#0D47A1;fontColor=#FFFFFF;fontSize=10;fontStyle=1;align=center;" value="5.0 REQUEST&lt;br&gt;MANAGEMENT" vertex="1">
+          <mxGeometry height="60" width="160" x="410" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="proc-feedback" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1976D2;strokeColor=#0D47A1;fontColor=#FFFFFF;fontSize=10;fontStyle=1;align=center;" value="6.0 FEEDBACK&lt;br&gt;&amp; SUPPORT" vertex="1">
+          <mxGeometry height="60" width="160" x="1030" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="proc-reports" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1976D2;strokeColor=#0D47A1;fontColor=#FFFFFF;fontSize=10;fontStyle=1;align=center;" value="7.0 REPORTS &lt;br&gt;&amp; ANALYTICS" vertex="1">
+          <mxGeometry height="60" width="160" x="40" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-admin-auth" edge="1" parent="1" source="admin" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=8;" target="proc-auth" value="Login, Manage Users">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-admin-reports" edge="1" parent="1" source="admin" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=8;" target="proc-reports" value="View Reports">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-lib-resource" edge="1" parent="1" source="librarian" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=8;" target="proc-resource" value="Upload, Manage">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-lib-request" edge="1" parent="1" source="librarian" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=8;" target="proc-request" value="Approve Requests">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-lib-feedback" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=8;" value="Review Feedback">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="165" y="593.9850746268658" as="sourcePoint" />
+            <mxPoint x="1030" y="637.0199004975123" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-user-search" edge="1" parent="1" source="user" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=8;" target="proc-search" value="Search Resources">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-user-download" edge="1" parent="1" source="user" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=8;" target="proc-download" value="Download, Bookmark">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-user-request" edge="1" parent="1" source="user" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=8;" target="proc-request" value="Request Document">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-user-feedback" edge="1" parent="1" source="user" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=8;" target="proc-feedback" value="Submit Feedback">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-visitor-search" edge="1" parent="1" source="visitor" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=8;" target="proc-search" value="Browse, Search">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-visitor-auth" edge="1" parent="1" source="visitor" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=8;" target="proc-auth" value="Register">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-auth-users" edge="1" parent="1" source="proc-auth" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=1;dashed=1;" target="users-db" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-resource-resdb" edge="1" parent="1" source="proc-resource" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=1;dashed=1;" target="resources-db" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-download-resdb" edge="1" parent="1" source="proc-download" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=1;dashed=1;" target="resources-db" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-download-file" edge="1" parent="1" source="proc-download" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=1;dashed=1;" target="file-storage" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-resource-file" edge="1" parent="1" source="proc-resource" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=1;dashed=1;" target="file-storage" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-request-reqdb" edge="1" parent="1" source="proc-request" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=1;dashed=1;exitX=0.875;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" target="requests-db" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="540" y="530" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-feedback-fbdb" edge="1" parent="1" source="proc-feedback" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=1;dashed=1;" target="feedback-db" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-reports-actdb" edge="1" parent="1" source="proc-reports" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=1;dashed=1;" target="activity-db" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-reports-userdb" edge="1" parent="1" source="proc-reports" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=1;dashed=1;" target="users-db" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

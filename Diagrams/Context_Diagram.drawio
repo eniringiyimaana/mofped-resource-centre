@@ -1,0 +1,112 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0">
+  <diagram name="Context Diagram" id="context-diagram">
+    <mxGraphModel dx="1562" dy="829" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontColor=#1a56db;" value="&lt;b&gt;MoFPED RESOURCE CENTRE - CONTEXT DIAGRAM (DFD Level 0)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="500" x="350" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="system-boundary" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1976D2;strokeWidth=3;dashed=1;" value="" vertex="1">
+          <mxGeometry height="300" width="400" x="400" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="system-process" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1976D2;strokeColor=#0D47A1;fontColor=#FFFFFF;fontSize=14;fontStyle=1;" value="&lt;b&gt;MoFPED&lt;br&gt;RESOURCE CENTRE&lt;br&gt;SYSTEM&lt;/b&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="500" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="entity-admin" parent="1" style="shape=actor;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontSize=11;fontStyle=1;" value="ADMINISTRATOR" vertex="1">
+          <mxGeometry height="80" width="120" x="30" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-admin1" edge="1" parent="1" source="entity-admin" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=9;" target="system-process" value="Manage Users, Roles, Settings">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="390" as="sourcePoint" />
+            <mxPoint x="500" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-admin2" edge="1" parent="1" source="system-process" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=9;" target="entity-admin" value="Reports, Logs">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="500" y="410" as="sourcePoint" />
+            <mxPoint x="200" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="entity-librarian" parent="1" style="shape=actor;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontSize=11;fontStyle=1;" value="LIBRARIAN" vertex="1">
+          <mxGeometry height="80" width="120" x="30" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-lib1" edge="1" parent="1" source="entity-librarian" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=9;" target="system-process" value="Upload Resources, Manage Tutorials, FAQs, Announcements">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="570" as="sourcePoint" />
+            <mxPoint x="500" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-lib2" edge="1" parent="1" source="system-process" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=9;" target="entity-librarian" value="Upload Status, Requests">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="500" y="560" as="sourcePoint" />
+            <mxPoint x="200" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="entity-user" parent="1" style="shape=actor;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=2;fontSize=11;fontStyle=1;" value="REGISTERED USER" vertex="1">
+          <mxGeometry height="80" width="130" x="995" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-user1" edge="1" parent="1" source="entity-user" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=9;" target="system-process" value="Search, Download, Bookmark, Request, Feedback">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="880" y="390" as="sourcePoint" />
+            <mxPoint x="700" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-user2" edge="1" parent="1" source="system-process" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=9;" target="entity-user" value="Search Results, Documents, Notifications">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="410" as="sourcePoint" />
+            <mxPoint x="880" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="entity-visitor" parent="1" style="shape=actor;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=2;fontSize=11;fontStyle=1;" value="VISITOR" vertex="1">
+          <mxGeometry height="80" width="120" x="1000" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-vis1" edge="1" parent="1" source="entity-visitor" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=9;" target="system-process" value="Browse, Search, Register">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="880" y="570" as="sourcePoint" />
+            <mxPoint x="700" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-vis2" edge="1" parent="1" source="system-process" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=9;" target="entity-visitor" value="Public Content, Registration Confirmation">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="560" as="sourcePoint" />
+            <mxPoint x="880" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="entity-email" parent="1" style="shape=actor;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#6A1B9A;strokeWidth=2;fontSize=11;fontStyle=1;" value="EMAIL SYSTEM" vertex="1">
+          <mxGeometry height="80" width="130" x="980" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-email1" edge="1" parent="1" source="system-process" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=9;dashed=1;" target="entity-email" value="Send Notifications, Password Reset, Alerts">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="350" as="sourcePoint" />
+            <mxPoint x="880" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="entity-db" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#424242;strokeWidth=2;fontSize=11;fontStyle=1;size=15;" value="DATABASE SERVER" vertex="1">
+          <mxGeometry height="80" width="120" x="30" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-db1" edge="1" parent="1" source="system-process" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=9;dashed=1;" target="entity-db" value="CRUD Operations">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="500" y="350" as="sourcePoint" />
+            <mxPoint x="200" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-db2" edge="1" parent="1" source="entity-db" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=9;dashed=1;" target="system-process" value="Data Retrieval">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="240" as="sourcePoint" />
+            <mxPoint x="500" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="entity-storage" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#424242;strokeWidth=2;fontSize=11;fontStyle=1;size=15;" value="FILE STORAGE" vertex="1">
+          <mxGeometry height="80" width="120" x="930" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-storage1" edge="1" parent="1" source="system-process" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;fontSize=9;dashed=1;" target="entity-storage" value="Upload/Download Files">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="640" as="sourcePoint" />
+            <mxPoint x="880" y="720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

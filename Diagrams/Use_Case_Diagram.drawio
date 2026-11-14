@@ -1,0 +1,195 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0">
+  <diagram name="Use Case Diagram" id="use-case-diagram">
+    <mxGraphModel dx="1875" dy="1040" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontColor=#1a56db;" value="&lt;b&gt;MoFPED RESOURCE CENTRE - USE CASE DIAGRAM&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="600" x="500" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="system-boundary" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1976D2;strokeWidth=3;dashed=1;fontSize=14;align=center;verticalAlign=top;fontColor=#1976D2;" value="&lt;b&gt;MoFPED Resource Centre System&lt;/b&gt;" vertex="1">
+          <mxGeometry height="975" width="880" x="320" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" parent="1" style="shape=actor;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontSize=13;fontStyle=1;" value="Administrator" vertex="1">
+          <mxGeometry height="90" width="110" x="80" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="librarian" parent="1" style="shape=actor;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontSize=13;fontStyle=1;" value="Librarian" vertex="1">
+          <mxGeometry height="90" width="110" x="80" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="user" parent="1" style="shape=actor;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=2;fontSize=13;fontStyle=1;" value="Registered User" vertex="1">
+          <mxGeometry height="90" width="130" x="1230" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor" parent="1" style="shape=actor;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=2;fontSize=13;fontStyle=1;" value="Visitor" vertex="1">
+          <mxGeometry height="90" width="110" x="1230" y="762.5" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-manage-users" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontSize=11;" value="Manage Users" vertex="1">
+          <mxGeometry height="55" width="130" x="420" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-manage-roles" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontSize=11;" value="Manage Roles" vertex="1">
+          <mxGeometry height="55" width="120" x="410" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-system-settings" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontSize=11;" value="System Settings" vertex="1">
+          <mxGeometry height="55" width="130" x="420" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-view-reports" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontSize=11;" value="View Reports" vertex="1">
+          <mxGeometry height="55" width="120" x="430" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-audit-logs" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontSize=11;" value="View Audit Logs" vertex="1">
+          <mxGeometry height="55" width="120" x="400" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-upload-resources" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontSize=11;" value="Upload Resources" vertex="1">
+          <mxGeometry height="55" width="140" x="380" y="523" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-manage-tutorials" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontSize=11;" value="Manage Tutorials" vertex="1">
+          <mxGeometry height="55" width="140" x="380" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-manage-faqs" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontSize=11;" value="Manage FAQs" vertex="1">
+          <mxGeometry height="55" width="130" x="400" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-approve-requests" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontSize=11;" value="Approve Document Requests" vertex="1">
+          <mxGeometry height="55" width="170" x="380" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-manage-announcements" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontSize=11;" value="Manage Announcements" vertex="1">
+          <mxGeometry height="55" width="170" x="380" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-manage-categories" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontSize=11;" value="Manage Categories" vertex="1">
+          <mxGeometry height="55" width="140" x="380" y="895" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-search" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontSize=11;" value="Search Resources" vertex="1">
+          <mxGeometry height="55" width="130" x="950" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-download" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontSize=11;" value="Download Documents" vertex="1">
+          <mxGeometry height="55" width="140" x="955" y="217.5" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-bookmark" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontSize=11;" value="Bookmark Resources" vertex="1">
+          <mxGeometry height="55" width="140" x="955" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-request" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontSize=11;" value="Request Documents" vertex="1">
+          <mxGeometry height="55" width="140" x="955" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-feedback" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontSize=11;" value="Submit Feedback" vertex="1">
+          <mxGeometry height="55" width="130" x="965" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-profile" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontSize=11;" value="Manage Profile" vertex="1">
+          <mxGeometry height="55" width="130" x="960" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-view-history" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontSize=11;" value="View Download History" vertex="1">
+          <mxGeometry height="55" width="150" x="965" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-browse" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontSize=11;" value="Browse Resources" vertex="1">
+          <mxGeometry height="55" width="130" x="950" y="935" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-register" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontSize=11;" value="Register Account" vertex="1">
+          <mxGeometry height="55" width="130" x="950" y="852.5" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-view-guides" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontSize=11;" value="View User Guides" vertex="1">
+          <mxGeometry height="55" width="130" x="940" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-view-tutorials" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontSize=11;" value="View Tutorials" vertex="1">
+          <mxGeometry height="55" width="120" x="965" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-admin-1" edge="1" parent="1" source="admin" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;" target="uc-manage-users" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-admin-2" edge="1" parent="1" source="admin" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;" target="uc-manage-roles" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-admin-3" edge="1" parent="1" source="admin" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;" target="uc-system-settings" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-admin-4" edge="1" parent="1" source="admin" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;" target="uc-view-reports" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-admin-5" edge="1" parent="1" source="admin" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;" target="uc-audit-logs" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-lib-1" edge="1" parent="1" source="librarian" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;" target="uc-upload-resources" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-lib-2" edge="1" parent="1" source="librarian" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;" target="uc-manage-tutorials" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-lib-3" edge="1" parent="1" source="librarian" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;" target="uc-manage-faqs" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-lib-4" edge="1" parent="1" source="librarian" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;" target="uc-approve-requests" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-lib-5" edge="1" parent="1" source="librarian" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;" target="uc-manage-announcements" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-lib-6" edge="1" parent="1" source="librarian" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;" target="uc-manage-categories" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-user-1" edge="1" parent="1" source="user" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;" target="uc-search" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-user-2" edge="1" parent="1" source="user" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;" target="uc-download" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-user-3" edge="1" parent="1" source="user" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;" target="uc-bookmark" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-user-4" edge="1" parent="1" source="user" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;" target="uc-request" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-user-5" edge="1" parent="1" source="user" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;" target="uc-feedback" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-user-6" edge="1" parent="1" source="user" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;" target="uc-profile" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-user-7" edge="1" parent="1" source="user" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;" target="uc-view-history" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-visitor-1" edge="1" parent="1" source="visitor" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;" target="uc-browse" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-visitor-2" edge="1" parent="1" source="visitor" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;" target="uc-register" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-visitor-3" edge="1" parent="1" source="visitor" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;" target="uc-view-guides" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-visitor-4" edge="1" parent="1" source="visitor" style="endArrow=classic;html=1;rounded=0;endFill=1;strokeWidth=2;" target="uc-view-tutorials" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="extend-login" edge="1" parent="1" source="uc-register" style="endArrow=open;html=1;rounded=0;dashed=1;fontSize=9;fontColor=#666666;" target="uc-login" value="«extend»">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1060" y="740" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uc-login" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;strokeWidth=2;fontSize=11;dashed=1;" value="Login" vertex="1">
+          <mxGeometry height="50" width="100" x="780" y="857.5" as="geometry" />
+        </mxCell>
+        <mxCell id="include-auth1" edge="1" parent="1" source="uc-manage-users" style="endArrow=open;html=1;rounded=0;dashed=1;fontSize=9;fontColor=#666666;" target="uc-authenticate" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="include-auth2" edge="1" parent="1" source="uc-manage-roles" style="endArrow=open;html=1;rounded=0;dashed=1;fontSize=9;fontColor=#666666;" target="uc-authenticate" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="include-auth3" edge="1" parent="1" source="uc-system-settings" style="endArrow=open;html=1;rounded=0;dashed=1;fontSize=9;fontColor=#666666;" target="uc-authenticate" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-authenticate" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;strokeWidth=2;fontSize=11;dashed=1;" value="Authenticate" vertex="1">
+          <mxGeometry height="50" width="110" x="670" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=13;" value="&lt;b&gt;LEGEND&lt;/b&gt;" vertex="1">
+          <mxGeometry height="20" width="170" x="40" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-actor" parent="1" style="shape=actor;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="100" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-actor-txt" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" value="Actor" vertex="1">
+          <mxGeometry height="20" width="80" x="140" y="925" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-uc" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="100" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-uc-txt" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" value="Use Case" vertex="1">
+          <mxGeometry height="20" width="80" x="140" y="965" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
